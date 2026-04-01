@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Zeeshan Zahid 👋
 
-<!--
-**zeeshanzahid142004-maker/zeeshanzahid142004-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 6th-semester Computer Science student at FAST NUCES, Lahore, passionate about mobile development, AI integration, and building scalable software solutions.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
+* **Languages:** Dart, Java, Kotlin, C#, Python, C++
+* **Mobile Dev:** Flutter, Android Studio
+* **Game Dev:** Unity
+* **Backend & AI:** Firebase, Python (DeBERTa)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Working On
+* Developing **StackBoxAi Employee App**, a warehouse management system using voice commands and QR tracking.
+* Seeking Summer 2026 Software Engineering Internships!
+
+### 📫 Let's Connect
+* [LinkedIn](https://www.linkedin.com/in/zeeshan-zahid-87003b394)
+* Email: zeeshanzahid142004@gmail.com
